@@ -13,3 +13,7 @@ Carver maintains this page. GitHub runs the checks from outside our hosting prov
 The schedule requests one check per hour. GitHub can delay or suspend scheduled checks, including after 60 days without repository activity. If the most recent result is over two hours old, treat the current state as unknown.
 
 Run the same check with Python 3.9 or later using `python3 -I check.py`. [Source](check.py) · [Schedule](.github/workflows/pages.yml)
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
